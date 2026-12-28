@@ -42,8 +42,8 @@ certutil -hashfile DNA-Club-v1.0.0-win64.zip SHA256
 ```
 
 ```text
-681452d55bec6e2a53987fe8643341ee7318d6330f14523c246bbbbe459acaa7  DNA-Club-v1.0.0-win64.zip
-102c7d288694b0eca29477712aef9b1be139976fdc4a68af3835b3b848f4ee1b  DNA-Club/DNA-Club.exe
+e945334888b275c42346e69eaceb8755eb4e1f42da7f32fb31a956f1178150b8  DNA-Club-v1.0.0-win64.zip
+b78ac9733114977b8be98dd7325c11036c06805fa8994235814cc9af75396345  DNA-Club/DNA-Club.exe
 ```
 
 ## Bon à savoir
