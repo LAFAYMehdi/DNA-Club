@@ -1,0 +1,15 @@
+Copyright (c) 2026 MehdiModsFM (LAFAYMehdi). All rights reserved. / Tous droits réservés.
+
+DNA Club is free for personal, offline, single-player use.
+Redistribution, mirroring, re-uploading, resale or commercial reuse without written
+permission is forbidden. The software is provided "as is", without warranty of any kind.
+
+DNA Club est gratuit pour un usage personnel, hors ligne et en solo.
+Toute redistribution, mise en miroir, remise en ligne, revente ou réutilisation
+commerciale sans accord écrit est interdite. Logiciel fourni « en l'état », sans garantie.
+
+Third-party components / Composants tiers :
+Python (PSF License), Nuitka (Apache 2.0), pywebview (BSD 3-Clause), zstandard (BSD 3-Clause),
+pythonnet, clr_loader, bottle, proxy_tools (MIT), typing_extensions (PSF), OpenSSL (Apache 2.0),
+libffi (MIT), Kanit and Barlow fonts (SIL Open Font License 1.1),
+Microsoft Edge WebView2 and Visual C++ runtime (c) Microsoft Corporation.
