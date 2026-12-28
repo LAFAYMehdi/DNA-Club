@@ -22,7 +22,7 @@ Play by your own club rules: generate native `.fmf` player search filters and se
 - 36 challenge presets (30 ready, 6 partial: each card lists what remains manual), in English or French
 - Closing the game restores its normal behaviour
 
-![Challenge presets](images/outil-prereglages-en.webp)
+<p align="center"><img src="images/outil-regles-en.webp" alt="Adding a rule" width="640"></p>
 
 ## Install
 
@@ -42,15 +42,15 @@ certutil -hashfile DNA-Club-v1.0.0-win64.zip SHA256
 ```
 
 ```text
-1498bef19e53a851424b09c8ed40c70a5ed94450ff900c78f2691bd9440c3c47  DNA-Club-v1.0.0-win64.zip
-4bb8b767bdf462844759132901971a461c9909e7e9cf2ae5813476d622d70fbc  DNA-Club/DNA-Club.exe
+dcd913fbe5e0c4c7bb66d70f26679a8977bc86ab0b864a47c93f712a401f562f  DNA-Club-v1.0.0-win64.zip
+102c7d288694b0eca29477712aef9b1be139976fdc4a68af3835b3b848f4ee1b  DNA-Club/DNA-Club.exe
 ```
 
 ## Good to know
 
 - FM27 remembers a player's eligibility once you have opened their profile: apply the rule before loading your save.
 - Scouts and staff can still recommend players who do not match your rule.
-- Known issue: the scout filter prepared from a territory rule can list the wrong youth-training clubs. Check them before using it.
+- To include youth-training clubs in a search filter, load your career in FM27 first (club IDs depend on the save's loaded leagues). Birth cities work even when the game is closed.
 - On a game version that the tool does not recognise, it refuses to apply the rule without changing anything.
 - Single-player and offline use, at your own risk. Keep backups of your saves.
 

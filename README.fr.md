@@ -22,7 +22,7 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 - 36 préréglages de défis (30 prêts, 6 partiels : chaque carte indique ce qui reste manuel), en français ou en anglais
 - Fermer le jeu rétablit son fonctionnement normal
 
-![Préréglages de défis](images/outil-prereglages-fr.webp)
+<p align="center"><img src="images/outil-regles-fr.webp" alt="Ajout d’une règle" width="640"></p>
 
 ## Installation
 
@@ -42,15 +42,15 @@ certutil -hashfile DNA-Club-v1.0.0-win64.zip SHA256
 ```
 
 ```text
-1498bef19e53a851424b09c8ed40c70a5ed94450ff900c78f2691bd9440c3c47  DNA-Club-v1.0.0-win64.zip
-4bb8b767bdf462844759132901971a461c9909e7e9cf2ae5813476d622d70fbc  DNA-Club/DNA-Club.exe
+dcd913fbe5e0c4c7bb66d70f26679a8977bc86ab0b864a47c93f712a401f562f  DNA-Club-v1.0.0-win64.zip
+102c7d288694b0eca29477712aef9b1be139976fdc4a68af3835b3b848f4ee1b  DNA-Club/DNA-Club.exe
 ```
 
 ## Bon à savoir
 
 - FM27 retient l'éligibilité d'un joueur dès que sa fiche a été ouverte : appliquez la règle avant de charger la partie.
 - Les recruteurs et le staff peuvent encore proposer des joueurs hors règle.
-- Défaut connu : le filtre de recherche préparé à partir d'une règle de territoire peut contenir de mauvais clubs formateurs. Vérifiez-les avant de l'utiliser.
+- Pour inclure les clubs formateurs dans un filtre de recherche, chargez d'abord votre partie dans FM27 (leurs numéros dépendent des championnats chargés). Les villes de naissance fonctionnent même jeu fermé.
 - Sur une version du jeu que l'outil ne reconnaît pas, il refuse d'appliquer la règle sans rien modifier.
 - Usage solo et hors ligne, à vos risques. Gardez une copie de vos sauvegardes.
 
