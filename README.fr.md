@@ -6,7 +6,7 @@
 
 Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf` natifs et configurez des restrictions territoriales ou salariales en local sous Windows, sans aucune collecte de données. Pour Football Manager 27.
 
-**[Télécharger DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · Testé avec FM27 27.2.1
+**[Télécharger DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1
 
 ![Interface de DNA Club](images/outil-interface-fr.webp)
 

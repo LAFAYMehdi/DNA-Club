@@ -6,7 +6,7 @@
 
 Play by your own club rules: generate native `.fmf` player search filters and set regional or squad restrictions locally on Windows, with zero telemetry. For Football Manager 27.
 
-**[Download DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · Tested with FM27 27.2.1
+**[Download DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · [Official website](https://mehdimodsfm.com/dna-club) · Tested with FM27 27.2.1
 
 ![DNA Club interface](images/outil-interface-en.webp)
 
