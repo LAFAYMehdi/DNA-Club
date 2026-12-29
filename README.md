@@ -6,7 +6,7 @@
 
 Play by your own club rules: generate native `.fmf` player search filters and set regional or squad restrictions locally on Windows, with zero telemetry. For Football Manager 27.
 
-**[Download DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · [Official website](https://mehdimodsfm.com/dna-club) · Tested with FM27 27.2.1
+**[Download DNA Club v1.0.0](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · [Official website](https://mehdimodsfm.com/dna-club) · Tested with FM27 27.2.1
 
 ![DNA Club interface](images/outil-interface-en.webp)
 
@@ -26,7 +26,7 @@ Play by your own club rules: generate native `.fmf` player search filters and se
 
 ## Install
 
-1. Download `DNA-Club-v1.0.0-win64.zip` from [Releases](https://github.com/LAFAYMehdi/DNA-Club/releases/latest).
+1. Download `DNA-Club-v1.0.0-win64.zip` from [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
 2. Right-click the zip, choose *Extract All*. Keep the whole `DNA-Club` folder together.
 3. Run `DNA-Club.exe`. Nothing else to install.
 4. If Windows shows "Windows protected your PC", check the SHA-256 below, then click *More info* and *Run anyway*.
@@ -56,9 +56,9 @@ b78ac9733114977b8be98dd7325c11036c06805fa8994235814cc9af75396345  DNA-Club/DNA-C
 
 ## Help
 
-- [Report a bug](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=bug)
-- [Suggest an improvement](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=enhancement)
-- [Request a preset](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=preset)
+- [Report a bug](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=bug)
+- [Suggest an improvement](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=enhancement)
+- [Request a preset](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=preset)
 
 ## Terms
 

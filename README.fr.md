@@ -6,7 +6,7 @@
 
 Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf` natifs et configurez des restrictions territoriales ou salariales en local sous Windows, sans aucune collecte de données. Pour Football Manager 27.
 
-**[Télécharger DNA Club v1.0.0](https://github.com/LAFAYMehdi/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1
+**[Télécharger DNA Club v1.0.0](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1
 
 ![Interface de DNA Club](images/outil-interface-fr.webp)
 
@@ -26,7 +26,7 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 
 ## Installation
 
-1. Téléchargez `DNA-Club-v1.0.0-win64.zip` depuis les [Releases](https://github.com/LAFAYMehdi/DNA-Club/releases/latest).
+1. Téléchargez `DNA-Club-v1.0.0-win64.zip` depuis les [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
 2. Clic droit sur le zip, *Extraire tout*. Gardez tout le dossier `DNA-Club` ensemble.
 3. Lancez `DNA-Club.exe`. Rien d'autre à installer.
 4. Si Windows affiche « Windows a protégé votre ordinateur », vérifiez l'empreinte SHA-256 ci-dessous, puis cliquez sur *Informations complémentaires* et *Exécuter quand même*.
@@ -56,9 +56,9 @@ b78ac9733114977b8be98dd7325c11036c06805fa8994235814cc9af75396345  DNA-Club/DNA-C
 
 ## Aide
 
-- [Signaler un bug](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=bug)
-- [Proposer une amélioration](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=enhancement)
-- [Demander un préréglage](https://github.com/LAFAYMehdi/DNA-Club/issues/new?labels=preset)
+- [Signaler un bug](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=bug)
+- [Proposer une amélioration](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=enhancement)
+- [Demander un préréglage](https://github.com/MehdiModsFM/DNA-Club/issues/new?labels=preset)
 
 ## Conditions
 
