@@ -6,7 +6,7 @@
 
 Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf` natifs et configurez des restrictions territoriales ou salariales en local sous Windows, sans aucune collecte de données. Pour Football Manager 27.
 
-**[Télécharger DNA Club v1.0.0](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1
+**[Télécharger DNA Club v1.0.1](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1 (Steam et Xbox Game Pass ; support Epic Games ajouté)
 
 ![Interface de DNA Club](images/outil-interface-fr.webp)
 
@@ -26,7 +26,7 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 
 ## Installation
 
-1. Téléchargez `DNA-Club-v1.0.0-win64.zip` depuis les [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
+1. Téléchargez `DNA-Club-v1.0.1-win64.zip` depuis les [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
 2. Clic droit sur le zip, *Extraire tout*. Gardez tout le dossier `DNA-Club` ensemble.
 3. Lancez `DNA-Club.exe`. Rien d'autre à installer.
 4. Si Windows affiche « Windows a protégé votre ordinateur », vérifiez l'empreinte SHA-256 ci-dessous, puis cliquez sur *Informations complémentaires* et *Exécuter quand même*.
@@ -38,12 +38,12 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 L'application n'est pas signée numériquement : SmartScreen ou l'antivirus peut afficher une alerte. Dans PowerShell :
 
 ```powershell
-certutil -hashfile DNA-Club-v1.0.0-win64.zip SHA256
+certutil -hashfile DNA-Club-v1.0.1-win64.zip SHA256
 ```
 
 ```text
-e945334888b275c42346e69eaceb8755eb4e1f42da7f32fb31a956f1178150b8  DNA-Club-v1.0.0-win64.zip
-b78ac9733114977b8be98dd7325c11036c06805fa8994235814cc9af75396345  DNA-Club/DNA-Club.exe
+df3e1405fdf46dbc473fc819393595f5397395268d90d247f71077edb9d8ba0d  DNA-Club-v1.0.1-win64.zip
+f4a3e1b765609226fc1225e8824652b9e1cce309834451cf268fc6e1022f6f69  DNA-Club/DNA-Club.exe
 ```
 
 ## Bon à savoir

@@ -6,7 +6,7 @@
 
 Play by your own club rules: generate native `.fmf` player search filters and set regional or squad restrictions locally on Windows, with zero telemetry. For Football Manager 27.
 
-**[Download DNA Club v1.0.0](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · [Official website](https://mehdimodsfm.com/dna-club) · Tested with FM27 27.2.1
+**[Download DNA Club v1.0.1](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64-bit) · [Official website](https://mehdimodsfm.com/dna-club) · Tested with FM27 27.2.1 (Steam & Xbox Game Pass; Epic Games support added)
 
 ![DNA Club interface](images/outil-interface-en.webp)
 
@@ -26,7 +26,7 @@ Play by your own club rules: generate native `.fmf` player search filters and se
 
 ## Install
 
-1. Download `DNA-Club-v1.0.0-win64.zip` from [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
+1. Download `DNA-Club-v1.0.1-win64.zip` from [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
 2. Right-click the zip, choose *Extract All*. Keep the whole `DNA-Club` folder together.
 3. Run `DNA-Club.exe`. Nothing else to install.
 4. If Windows shows "Windows protected your PC", check the SHA-256 below, then click *More info* and *Run anyway*.
@@ -38,12 +38,12 @@ Play by your own club rules: generate native `.fmf` player search filters and se
 The application is not digitally signed, so SmartScreen or your antivirus may warn you. In PowerShell:
 
 ```powershell
-certutil -hashfile DNA-Club-v1.0.0-win64.zip SHA256
+certutil -hashfile DNA-Club-v1.0.1-win64.zip SHA256
 ```
 
 ```text
-e945334888b275c42346e69eaceb8755eb4e1f42da7f32fb31a956f1178150b8  DNA-Club-v1.0.0-win64.zip
-b78ac9733114977b8be98dd7325c11036c06805fa8994235814cc9af75396345  DNA-Club/DNA-Club.exe
+df3e1405fdf46dbc473fc819393595f5397395268d90d247f71077edb9d8ba0d  DNA-Club-v1.0.1-win64.zip
+f4a3e1b765609226fc1225e8824652b9e1cce309834451cf268fc6e1022f6f69  DNA-Club/DNA-Club.exe
 ```
 
 ## Good to know
