@@ -6,7 +6,7 @@
 
 Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf` natifs et configurez des restrictions territoriales ou salariales en local sous Windows, sans aucune collecte de données. Pour Football Manager 27.
 
-**[Télécharger DNA Club v1.0.1](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1 (Steam et Xbox Game Pass ; support Epic Games ajouté)
+**[Télécharger DNA Club v1.1.0](https://github.com/MehdiModsFM/DNA-Club/releases/latest)** (Windows 10 / 11, 64 bits) · [Site officiel](https://mehdimodsfm.com/dna-club-fr) · Testé avec FM27 27.2.1 (Steam et Xbox Game Pass ; support Epic Games ajouté)
 
 ![Interface de DNA Club](images/outil-interface-fr.webp)
 
@@ -19,6 +19,7 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 
 **Règles sur mesure et préréglages** — restrictions de transfert, plafonds salariaux, limites d'âge ou contrôle du onze, en mémoire vive uniquement.
 - Territoire, nation unique, multi-nations (autoriser ou exclure), zéro transfert
+- Option **Libérer les joueurs non éligibles du club** (équipe A + jeunes) avec aperçu et confirmation une fois la partie chargée
 - 36 préréglages de défis (30 prêts, 6 partiels : chaque carte indique ce qui reste manuel), en français ou en anglais
 - Fermer le jeu rétablit son fonctionnement normal
 
@@ -26,7 +27,7 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 
 ## Installation
 
-1. Téléchargez `DNA-Club-v1.0.1-win64.zip` depuis les [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
+1. Téléchargez `DNA-Club-v1.1.0-win64.zip` depuis les [Releases](https://github.com/MehdiModsFM/DNA-Club/releases/latest).
 2. Clic droit sur le zip, *Extraire tout*. Gardez tout le dossier `DNA-Club` ensemble.
 3. Lancez `DNA-Club.exe`. Rien d'autre à installer.
 4. Si Windows affiche « Windows a protégé votre ordinateur », vérifiez l'empreinte SHA-256 ci-dessous, puis cliquez sur *Informations complémentaires* et *Exécuter quand même*.
@@ -38,12 +39,12 @@ Jouez selon vos propres règles de club : créez des filtres de recherche `.fmf`
 L'application n'est pas signée numériquement : SmartScreen ou l'antivirus peut afficher une alerte. Dans PowerShell :
 
 ```powershell
-certutil -hashfile DNA-Club-v1.0.1-win64.zip SHA256
+certutil -hashfile DNA-Club-v1.1.0-win64.zip SHA256
 ```
 
 ```text
-df3e1405fdf46dbc473fc819393595f5397395268d90d247f71077edb9d8ba0d  DNA-Club-v1.0.1-win64.zip
-f4a3e1b765609226fc1225e8824652b9e1cce309834451cf268fc6e1022f6f69  DNA-Club/DNA-Club.exe
+5de11ff145050a15917399f42d56d951b653ba3587a3792c831a9380ba087823  DNA-Club-v1.1.0-win64.zip
+be2c6d43455080587fec83fdf887f9d5e2b2491d10c4d4c7d2427d42a478df8e  DNA-Club/DNA-Club.exe
 ```
 
 ## Bon à savoir
